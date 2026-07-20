@@ -1,0 +1,51 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# ===== Виртуальные окружения =====
+venv/
+.venv/
+env/
+ENV/
+
+# ===== Переменные окружения — НИКОГДА не коммитим =====
+.env
+runmanager-api/.env
+certificate-service/.env
+
+# ===== pytest =====
+.pytest_cache/
+.coverage
+htmlcov/
+pytest.ini
+
+# ===== Alembic =====
+# versions коммитим — это история миграций
+# но кэш не нужен
+alembic/__pycache__/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS =====
+.DS_Store          # Mac
+Thumbs.db          # Windows
+desktop.ini
+
+# ===== Docker =====
+*.log
+
+# ===== Сертификаты (генерируются динамически) =====
+certificate-service/certificates/
+
+# ===== Временные файлы =====
+*.tmp
+*.temp
